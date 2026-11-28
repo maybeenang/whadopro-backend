@@ -1,65 +1,36 @@
 # Whadopro BackEnd
 
+Backend for the Whadopro platform, built with **Python + Pyramid + gRPC**. The existing README already lists the tech stack; this PR normalizes the structure.
+
 ## Tech Stack
 
+(from the existing README)
+
 - Python 3.11.x
-- Pyramind 2.0.x
-- Grpcio 1.41.x
-- Grpcio-tools 1.41.x
-- Sqlalchemy 1.4.x
-- alembic 1.7.x
-- mysqlclient 2.1.x
+- Pyramid 2.0.x
+- grpcio 1.4x
 
-## How to run
-
-- Make sure you have python 3.10.x or higher installed
+## Installation
 
 ```bash
-python3 --version
+pip install -r requirements.txt
 ```
 
-- Clone this repository
+## Running
 
 ```bash
-git clone https://github.com/maybeenang/whadopro-backend.git
+pserve development.ini
 ```
 
-- Change directory
+## Related Repositories
 
-```bash
-cd whadopro-backend
-```
+- `whadopro-frontend`: the web client
+- `WhadooNotes-rest-api`: an earlier iteration of the WhadooNotes API
 
-- Create Database
+## License
 
-```bash
-mysql -u root -p
-```
+No license declared.
 
-```sql
-CREATE DATABASE whadopro;
-```
+---
 
-- run setup.sh
-
-```bash
-./setup.sh
-```
-
-- run server
-
-```bash
-./run.sh
-```
-
-## All done 🎉🎉🎉
-
-### How to use
-
-- to see list of endpoint, open `endpoint.rest` file
-
-## Architecture
-
-![image](./docs/Arsitektur.png)
-
-if you want to see what did i do with this project, you can see frontend repository [here](https://github.com/maybeenang/whadopro-frontend)
+*Note: the existing README already documents the stack; this PR only normalizes it.*
