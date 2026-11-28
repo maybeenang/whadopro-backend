@@ -1,10 +1,8 @@
 # Whadopro BackEnd
 
-Backend for the Whadopro platform, built with **Python + Pyramid + gRPC**. The existing README already lists the tech stack; this PR normalizes the structure.
+Backend for the Whadopro platform, built with **Python + Pyramid + gRPC**.
 
 ## Tech Stack
-
-(from the existing README)
 
 - Python 3.11.x
 - Pyramid 2.0.x
@@ -30,7 +28,3 @@ pserve development.ini
 ## License
 
 No license declared.
-
----
-
-*Note: the existing README already documents the stack; this PR only normalizes it.*
