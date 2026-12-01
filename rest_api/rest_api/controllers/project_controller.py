@@ -114,10 +114,10 @@ class ProjectController:
             client = ProjectClient()
             response = client.getProjectByUserId(int(user_id))
 
-            if (type(response) is list) and (len(response) > 0):
+            if isinstance(response, list):
                 return response
 
-            if response["status"] == False:
+            if response.get("status") is False:
                 return Response(
                     status=404,
                     json_body=dict(
